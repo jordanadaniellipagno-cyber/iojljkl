@@ -1,0 +1,109 @@
+body {
+    font-family: "Nata Sans", sans-serif;  
+    color: #c2c2c2;
+    line-height: 1.6;
+    padding-top: 80px;
+    background-color: #000000
+
+}
+
+img{
+    width: 100%;
+    height:auto;
+    display :block;
+    margin: 0 auto;
+    box-shadow: #c2c2c2;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 10PX;
+
+}
+nav {
+    font-size: 16px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #ffffff, #000e1f, #020064);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px 32px;
+    z-index: 10;
+    height: 80px;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.3);
+    
+}
+
+
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+
+nav ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 500;
+    transition: border-color 0.2s ease;
+    background-color: transparent;
+    border-radius: 50px;
+    border: 2px solid transparent;
+    padding: 5px;
+    padding-left: 14px;
+    padding-right: 14px;
+}
+
+
+
+nav ul li a:hover {
+    border-color: rgb(255, 255, 255);
+}
+
+
+.container{
+    padding-top: 10px;
+    display: block;
+    gap: 10px;
+    height: 80px;
+    
+} 
+
+.container a{
+    margin-left: 40px;
+    text-decoration: none;
+    text-align: left;
+    color: rgb(255, 255, 255);
+}
+.container a:hover{
+    text-decoration:underline ;
+}
+
+ .titulo{
+    height: 300px;
+    
+    align-content: center;
+    text-align: center; 
+    font-size: 30px;
+    color: rgb(241, 241, 241);
+    text-shadow: 2px 2px 6px rgba(255, 255, 255, 0.7);
+    height: 70px;
+   
+}
+
+.cont-banner{
+    
+    height: 80px;
+}
+
+.cont-enredo {
+  
+    height: px;
+    padding: 200px;
+    
+}
